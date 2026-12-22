@@ -1,0 +1,7 @@
+DISPLAY_NAME=Detroit Roleplay Store
+DESCRIPTION=Loja Oficial Detroit Roleplay
+LANGUAGE=node
+MEMORY=512
+VERSION=recommended
+SUBDOMAIN=detroit-store
+CUSTOM_COMMAND=npm start
