@@ -36,6 +36,7 @@ jobs:
       - name: Publish prebuilt .next to deploy branch
         run: |
           rm -rf .next/cache .github
+          sed -i '/\.next/d' .gitignore
           git checkout --orphan deploy
           git reset
           git add -A
