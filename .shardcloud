@@ -4,4 +4,4 @@ LANGUAGE=node
 MEMORY=512
 VERSION=recommended
 SUBDOMAIN=detroit-roleplay-store
-CUSTOM_COMMAND=npm run build && npm run start
+CUSTOM_COMMAND=npm start

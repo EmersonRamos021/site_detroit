@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "NODE_OPTIONS='--max-old-space-size=400' next build",
-    "start": "next start -H 0.0.0.0 -p 80",
+    "start": "npm run build && next start -H 0.0.0.0 -p 80",
     "lint": "eslint"
   },
   "dependencies": {
