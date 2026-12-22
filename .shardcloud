@@ -3,5 +3,5 @@ DESCRIPTION=Loja Oficial Detroit Roleplay
 LANGUAGE=node
 MEMORY=512
 VERSION=recommended
-SUBDOMAIN=detroit-roleplay-store
+SUBDOMAIN=detroit-store
 CUSTOM_COMMAND=npm start
